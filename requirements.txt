@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+pandas
+geopy
+scikit-learn
+pystac-client
+fpdf2
+numpy
+python-multipart

@@ -5,7 +5,7 @@ import { Line, Bar, Doughnut } from 'react-chartjs-2';
 import 'chart.js/auto';
 import { Download, MapPin, Activity, ThermometerSun, TrendingUp, AlertTriangle, BarChart3, Globe, Zap, ChevronDown } from 'lucide-react';
 
-const API_BASE_URL = 'http://localhost:8000';
+const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
 
 // ─── Animated Counter Component ───────────────────────────────────
 function AnimatedCounter({ value, suffix = '', decimals = 2 }) {
