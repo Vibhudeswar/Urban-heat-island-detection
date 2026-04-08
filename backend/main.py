@@ -57,12 +57,15 @@ def read_root():
 @app.get("/districts")
 def get_districts():
     try:
-        with open("data/districts.json", "r") as f:
+        # Use absolute path relative to this file
+        base_dir = os.path.dirname(os.path.abspath(__file__))
+        data_path = os.path.join(base_dir, "data", "districts.json")
+        with open(data_path, "r") as f:
             districts = json.load(f)
-            # Sort alphabetically
             return {"districts": sorted(list(set(districts)))}
-    except:
-        return {"districts": list(CITIES.keys())} # fallback to major cities
+    except Exception as e:
+        print(f"Error loading districts: {e}")
+        return {"districts": list(CITIES.keys())}
 
 @app.get("/past-temperature", response_model=PastTempResponse)
 def get_past_temperature(city: str):
