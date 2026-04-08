@@ -15,11 +15,11 @@
 *.log
 
 # Project Files
-run_project.bat
-fetch_districts.py
-fetch_districts_v2.py # if any
-data/districts.json.bak
-CITIES.json
-*.pdf
-*.csv
-/backend/data/districts.json
+# run_project.bat
+# fetch_districts.py
+# fetch_districts_v2.py
+# data/districts.json.bak
+# CITIES.json
+# *.pdf
+# *.csv
+# /backend/data/districts.json
