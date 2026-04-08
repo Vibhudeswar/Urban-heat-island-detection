@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #0B0F19 0%, #0d1325 50%, #0a0e1a 100%);
+  color: #E2E8F0;
+  min-height: 100vh;
+}
+
+/* Premium Glass Panel */
+.glass-panel {
+  background: rgba(26, 35, 51, 0.5);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 
+    0 4px 30px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-panel:hover {
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 
+    0 8px 40px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+/* Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Leaflet dark theme overrides */
+.leaflet-container {
+  background: #0B0F19 !important;
+  border-radius: 12px;
+}
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background: #1A2333 !important;
+  color: #E2E8F0 !important;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3) !important;
+}
+.leaflet-control-zoom a {
+  background: #1A2333 !important;
+  color: #E2E8F0 !important;
+  border-color: rgba(255,255,255,0.08) !important;
+}
+.leaflet-control-zoom a:hover {
+  background: #243044 !important;
+}
+.leaflet-tooltip {
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2) !important;
+  padding: 6px 10px !important;
+}
+
+/* Micro-animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 5px rgba(59,130,246,0.3); }
+  50% { box-shadow: 0 0 20px rgba(59,130,246,0.15); }
+}
+
+.glass-panel {
+  animation: fadeInUp 0.4s ease-out both;
+}
+.glass-panel:nth-child(2) { animation-delay: 0.05s; }
+.glass-panel:nth-child(3) { animation-delay: 0.1s; }
+.glass-panel:nth-child(4) { animation-delay: 0.15s; }
+.glass-panel:nth-child(5) { animation-delay: 0.2s; }
+
+/* Selection color */
+::selection {
+  background: rgba(59, 130, 246, 0.3);
+  color: #E2E8F0;
+}
+
+/* Select dropdown style fix */
+select option {
+  background: #0f172a;
+  color: #E2E8F0;
+}

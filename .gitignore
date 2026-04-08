@@ -1,0 +1,25 @@
+# Build/Dependencies
+**/venv/
+**/node_modules/
+**/dist/
+**/__pycache__/
+*.pyc
+
+# OS/IDEs
+.DS_Store
+.vscode/
+.idea/
+
+# System Files
+.gemini/
+*.log
+
+# Project Files
+run_project.bat
+fetch_districts.py
+fetch_districts_v2.py # if any
+data/districts.json.bak
+CITIES.json
+*.pdf
+*.csv
+/backend/data/districts.json
